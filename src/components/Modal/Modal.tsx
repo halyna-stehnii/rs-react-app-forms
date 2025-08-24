@@ -1,12 +1,7 @@
 import { createPortal } from 'react-dom';
 import { useEffect } from 'react';
+import type { ModalProps } from '../../types';
 import './Modal.css';
-
-interface ModalProps {
-  children: React.ReactNode;
-  isOpen: boolean;
-  onClose: () => void;
-}
 
 function Modal({ children, isOpen, onClose }: ModalProps) {
   useEffect(() => {

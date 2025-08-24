@@ -10,12 +10,14 @@
     box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
     border: 2px solid #CDC1FF;
     backdrop-filter: blur(10px);
-    min-width: 300px;
+    min-width: 600px;
+    max-width: 90vw;
+    max-height: 90vh;
+    overflow-y: auto;
     color: #333333;
 }
 
 .modal button {
-    margin-top: 20px;
     background: linear-gradient(45deg, #CDC1FF, #BFECFF);
     border: 1px solid #CDC1FF;
     color: #333333;
