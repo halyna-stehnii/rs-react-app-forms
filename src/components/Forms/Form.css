@@ -1,0 +1,357 @@
+.form-container {
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+.form {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+  align-items: start;
+}
+
+.form-group.full-width {
+  grid-column: 1 / -1;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.form-group label {
+  font-weight: 600;
+  color: #333;
+  font-size: 14px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.form-group input,
+.form-group textarea,
+.form-group select {
+  padding: 12px 16px;
+  border: 2px solid #CDC1FF;
+  border-radius: 12px;
+  font-size: 16px;
+  background: rgba(255, 246, 227, 0.5);
+  transition: all 0.3s ease;
+  font-family: inherit;
+}
+
+.form-group input:focus,
+.form-group textarea:focus,
+.form-group select:focus {
+  outline: none;
+  border-color: #BFECFF;
+  background: rgba(255, 246, 227, 0.8);
+  box-shadow: 0 0 0 3px rgba(191, 236, 255, 0.3);
+}
+
+.form-group input.error,
+.form-group textarea.error,
+.form-group select.error {
+  border-color: #ff6b6b;
+  background: rgba(255, 107, 107, 0.1);
+}
+
+.error-message {
+  color: #ff6b6b;
+  font-size: 12px;
+  font-weight: 500;
+  margin-top: 4px;
+}
+
+.file-info {
+  color: #28a745;
+  font-size: 12px;
+  font-weight: 500;
+  margin-top: 4px;
+}
+
+/* Checkbox styling */
+.checkbox-group {
+  flex-direction: row !important;
+  align-items: center;
+  gap: 12px !important;
+}
+
+.checkbox-group input[type="checkbox"] {
+  width: 20px;
+  height: 20px;
+  margin: 0;
+  cursor: pointer;
+  accent-color: #CDC1FF;
+}
+
+.checkbox-group label {
+  margin: 0;
+  cursor: pointer;
+  font-size: 14px;
+  text-transform: none;
+  letter-spacing: normal;
+  font-weight: 500;
+}
+
+.checkbox-group input[type="checkbox"].error {
+  outline: 2px solid #ff6b6b;
+  outline-offset: 2px;
+}
+
+input[type="file"] {
+  padding: 8px 12px;
+  cursor: pointer;
+}
+
+input[type="file"]::-webkit-file-upload-button {
+  background: linear-gradient(45deg, #CDC1FF, #BFECFF);
+  border: none;
+  border-radius: 8px;
+  padding: 8px 16px;
+  margin-right: 12px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 500;
+  color: #333;
+  transition: all 0.3s ease;
+}
+
+input[type="file"]::-webkit-file-upload-button:hover {
+  background: linear-gradient(45deg, #b8b5ff, #a8e0ff);
+}
+
+select {
+  cursor: pointer;
+  background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 20 20'%3e%3cpath stroke='%23CDC1FF' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5' d='M6 8l4 4 4-4'/%3e%3c/svg%3e");
+  background-position: right 12px center;
+  background-repeat: no-repeat;
+  background-size: 16px;
+  padding-right: 40px;
+  appearance: none;
+}
+
+.submit-button {
+  grid-column: 1 / -1;
+  padding: 14px 24px;
+  background: linear-gradient(45deg, #CDC1FF, #BFECFF);
+  border: 2px solid #CDC1FF;
+  border-radius: 12px;
+  color: #333;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin-top: 10px;
+  justify-self: center;
+  max-width: 300px;
+}
+
+.submit-button:hover:not(:disabled) {
+  background: linear-gradient(45deg, #b8b5ff, #a8e0ff);
+  transform: translateY(-2px);
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.15);
+}
+
+.submit-button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+  transform: none;
+  background: #e0e0e0;
+  color: #999;
+  border-color: #ccc;
+}
+
+.submit-button:disabled:hover {
+  background: #e0e0e0;
+  transform: none;
+  box-shadow: none;
+}
+
+.submit-button:focus {
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(205, 193, 255, 0.3);
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+  .form-container {
+    padding: 16px;
+    max-width: 500px;
+  }
+  
+  .form {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+  
+  .form-group input,
+  .form-group textarea,
+  .form-group select {
+    font-size: 16px;
+  }
+  
+  .checkbox-group {
+    flex-direction: row !important;
+    align-items: center !important;
+  }
+  
+  .submit-button {
+    max-width: none;
+  }
+}
+
+.form-group:last-of-type {
+  margin-bottom: 10px;
+}
+
+input[type="file"] {
+  padding: 8px 12px;
+  cursor: pointer;
+}
+
+.file-hint {
+  color: #666;
+  font-size: 12px;
+  font-style: italic;
+  margin-top: 4px;
+}
+
+.password-strength {
+  margin-top: 8px;
+}
+
+.password-strength-bar {
+  height: 4px;
+  background: #e0e0e0;
+  border-radius: 2px;
+  margin-bottom: 4px;
+  overflow: hidden;
+  position: relative;
+}
+
+.password-strength-bar::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 100%;
+  transition: all 0.3s ease;
+  border-radius: 2px;
+}
+
+.password-weak::after { 
+  background: #ff6b6b; 
+  width: 33%; 
+}
+
+.password-medium::after { 
+  background: #ffa500; 
+  width: 66%; 
+}
+
+.password-strong::after { 
+  background: #28a745; 
+  width: 100%; 
+}
+
+.password-strength-label {
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.password-strength-label.password-weak { color: #ff6b6b; }
+.password-strength-label.password-medium { color: #ffa500; }
+.password-strength-label.password-strong { color: #28a745; }
+
+.autocomplete-container {
+  position: relative;
+  width: 100%;
+}
+
+.autocomplete-input {
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.autocomplete-dropdown {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  right: 0;
+  background: white;
+  border: 2px solid #CDC1FF;
+  border-top: none;
+  border-radius: 0 0 12px 12px;
+  max-height: 200px;
+  overflow-y: auto;
+  z-index: 1000;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.autocomplete-option {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 16px;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+  border-bottom: 1px solid rgba(205, 193, 255, 0.3);
+}
+
+.autocomplete-option:hover {
+  background: rgba(191, 236, 255, 0.3);
+}
+
+.autocomplete-option:last-child {
+  border-bottom: none;
+}
+
+.country-name {
+  font-weight: 500;
+  color: #333;
+}
+
+.country-code {
+  font-size: 12px;
+  color: #666;
+  font-weight: 400;
+}
+
+.autocomplete-info {
+  padding: 8px 16px;
+  font-size: 12px;
+  color: #666;
+  font-style: italic;
+  text-align: center;
+  background: rgba(255, 246, 227, 0.5);
+}
+
+.field-error {
+  color: #ff6b6b;
+  font-size: 12px;
+  font-weight: 500;
+  margin-top: 4px;
+}
+
+/* Validation status styling */
+.validation-status {
+  grid-column: 1 / -1;
+  text-align: center;
+  margin: 10px 0;
+}
+
+.validation-message {
+  color: #ff6b6b;
+  font-size: 14px;
+  font-weight: 500;
+  background: rgba(255, 107, 107, 0.1);
+  padding: 12px 20px;
+  border-radius: 8px;
+  border: 1px solid rgba(255, 107, 107, 0.3);
+  display: inline-block;
+}
